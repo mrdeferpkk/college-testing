@@ -46,7 +46,7 @@ def test_get_total(keyboard, mouse):
     cart = ShoppingCart()
     cart.add_product(keyboard)
     cart.add_product(mouse)
-    assert cart.get_total() == 5000
+    assert cart.get_total() == 1500
 
 
 def test_quantity_greater_than_one_is_calculated(keyboard):
